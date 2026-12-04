@@ -39,7 +39,7 @@ The algorithm is the pure function `studybuddy/sm2.py::review`, so it is easy to
 pip install -r requirements-dev.txt
 python -m pytest
 ```
-25 tests cover the scheduler, the database layer (including SQL-injection text) and the CLI review loop.
+33 tests cover the scheduler, the database layer (including SQL-injection text) and the CLI review loop.
 They also run on every push through GitHub Actions.
 
 ## Project layout
@@ -56,5 +56,7 @@ tests/      # pytest tests
 - A small web page on top of the same database layer
 
 ## Portfolio
+
+Arabic explanation of how it works: [EXPLAINED.ar.md](EXPLAINED.ar.md)
 
 Full case study: <https://zalameri.github.io/project.html?p=studybuddy-flashcards>
